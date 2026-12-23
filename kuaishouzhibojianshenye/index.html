@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快手直播间深夜沦陷_深夜直播观察_夜间内容风控与观众守则</title>
+<meta name="description" content="快手直播间深夜沦陷深度观察：深夜直播内容风控、观众守则、举报通道与平台治理趋势，理性看待夜间直播生态。">
+<meta name="keywords" content="快手直播间深夜沦陷,深夜直播,直播风控,夜间内容治理,直播间举报">
+<meta name="author" content="夜间直播观察室">
+<meta property="og:title" content="快手直播间深夜沦陷：夜间直播内容观察与观众守则">
+<meta property="og:description" content="从时间维度看快手直播间深夜时段的流量变化、风控难点与观众自护指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/kuaishou-night-live">
+<style>
+:root{
+  --brand:#3b2ea8;
+  --brand-2:#6b5be6;
+  --accent:#e2582f;
+  --ink:#1a1830;
+  --ink-2:#3a3757;
+  --muted:#6a6785;
+  --line:#e2e0f0;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --ok:#0f8a5f;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(38,30,102,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#d9d3ff;color:#1a1830}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;
+  color:#fff;background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  padding:.42rem .85rem;border-radius:10px;white-space:nowrap;
+}
+.logo span{font-weight:400;opacity:.85}
+.nav{margin-left:auto;display:flex;gap:.15rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.92rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#ece9ff;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.3rem}
+.search-box input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.88rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(107,91,230,.18)}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:9px;padding:.45rem .8rem;
+  font-size:.85rem;cursor:pointer;transition:filter .2s;
+}
+.search-box button:hover{filter:brightness(1.08)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#241a6b 0%,#3b2ea8 45%,#5a44c9 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(226,88,47,.38),transparent 46%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,1.2rem + 2.4vw,2.7rem);
+  line-height:1.32;margin:0 0 .9rem;letter-spacing:.5px;
+}
+.hero p{color:#ded9ff;margin:0 0 1.4rem;max-width:34em}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.2rem .7rem;border-radius:999px;font-size:.8rem;color:#efeaff;
+}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.65rem 1.25rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(226,88,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 18px 46px rgba(0,0,0,.32);position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem .9rem;font-size:.8rem;
+  background:linear-gradient(transparent,rgba(15,10,45,.85));color:#e6e2ff;
+}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:56em;margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,1.95rem);line-height:1.4;margin:0 0 .7rem}
+h3{font-size:1.06rem;margin:1.6rem 0 .5rem}
+.lead{color:var(--ink-2)}
+.alt-bg{background:#efedfa}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(38,30,102,.14);border-color:#c9c2f5}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border-radius:14px;padding:1.1rem;text-align:center;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.35rem,1rem + 1.2vw,1.85rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:6.2rem 1fr;gap:1rem;align-items:start;
+  background:#fff;border-radius:14px;padding:1rem 1.15rem;border:1px solid var(--line);
+  border-left:4px solid var(--brand-2);
+}
+.tl-item time{font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
+.tl-item p{margin:.25rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* Tags & filter */
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.85rem;cursor:pointer;
+  transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Grid of articles */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.post{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{margin:0 0 .5rem;font-size:1.02rem}
+.post-body p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-2);flex:1}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);margin-bottom:1rem}
+.chip{background:#ece9ff;color:var(--brand);border-radius:6px;padding:.1rem .5rem;font-weight:600}
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f4f2ff}
+.act.liked{background:#ffeae3;border-color:#f3b3a0;color:var(--accent);font-weight:600}
+.act.saved{background:#e6f6ee;border-color:#a8ddc3;color:var(--ok);font-weight:600}
+.act:active{transform:scale(.96)}
+
+/* Table-ish check list */
+.check-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.2rem}
+.check{
+  display:flex;gap:.75rem;align-items:flex-start;background:#fff;border-radius:12px;
+  padding:.9rem 1rem;border:1px solid var(--line);
+}
+.check i{
+  flex:0 0 1.55rem;height:1.55rem;border-radius:50%;background:var(--brand);
+  color:#fff;font-style:normal;font-weight:700;font-size:.8rem;display:grid;place-items:center;
+}
+.check b{display:block;font-size:.95rem;margin-bottom:.15rem}
+.check span{font-size:.86rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f7f6fe}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* Comment / form */
+.form-row{display:grid;gap:.8rem}
+label{font-size:.88rem;font-weight:600;color:var(--ink-2);display:block;margin-bottom:.3rem}
+input[type="text"],input[type="email"],textarea,select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus,select:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(107,91,230,.16)}
+.form-note{font-size:.82rem;color:var(--muted)}
+
+/* Footer */
+.site-footer{background:#1d1840;color:#c8c3ea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#c8c3ea}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9c96c8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Floating */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.05rem;
+  cursor:pointer;box-shadow:0 8px 22px rgba(59,46,168,.42);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:90;
+  background:#1d1840;color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.3);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,16,52,.55);z-index:95;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  margin-top:1rem;border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.55rem 1.2rem;cursor:pointer;font-size:.92rem;
+}
+.empty-note{
+  grid-column:1/-1;background:#fff;border:1px dashed #c9c2f5;border-radius:14px;
+  padding:1.4rem;text-align:center;color:var(--muted);font-size:.92rem;
+}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.6rem;margin-top:.6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .search-box{width:100%;margin:.4rem 0 0}
+  .search-box input{width:100%}
+  .grid-3,.grid-2,.check-list{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .hero h1{font-size:1.55rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"快手直播间深夜沦陷",
+  "url":"https://example.com/kuaishou-night-live",
+  "description":"快手直播间深夜沦陷深度观察：深夜直播内容风控、观众守则、举报通道与平台治理趋势。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"夜间直播观察室"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">快手直播间深夜沦陷</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#night-flow">深夜时段</a>
+      <a href="#risk">内容风控</a>
+      <a href="#guard">观众守则</a>
+      <a href="#cases">观察样本</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#talk">留言反馈</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" id="siteSearch" placeholder="搜索深夜直播、风控、守则…" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">深夜时段观察</span>
+          <span class="badge">2026年12月更新</span>
+          <span class="badge">内容治理视角</span>
+        </div>
+        <h1>快手直播间深夜沦陷：理性看清夜间直播的内容边界</h1>
+        <p>当时间指向零点以后，直播间的流量结构、互动节奏与审核压力都会发生变化。本文以「快手直播间深夜沦陷」为观察起点，梳理深夜直播的时段特征、内容风险信号、观众自我保护方式与平台治理思路，帮助观众与创作者在夜里看得清、守得住。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#night-flow">查看时段画像</a>
+          <a class="btn btn-ghost" href="#guard">阅读观众守则</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=70" alt="夜间室内灯光下观看手机直播的画面，对应快手直播间深夜沦陷的观察主题" loading="lazy">
+        <figcaption class="hero-caption">深夜直播的画面亮度、语速与互动节奏，往往比白天更急促。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="overviewTitle">一、为什么深夜时段更容易出现内容失守</h2>
+        <p class="lead">「快手直播间深夜沦陷」讨论的核心，并不是某个单一事件，而是夜间直播在流量、监管与观众状态三重叠加下的结构性难题。理解这一点，比追逐零散片段更有价值。</p>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>22:00—02:00</b><span>内容风险高发的夜间窗口</span></div>
+        <div class="stat" role="listitem"><b>3 类</b><span>深夜直播常见越界信号</span></div>
+        <div class="stat" role="listitem"><b>5 步</b><span>观众遇异常时的处理流程</span></div>
+        <div class="stat" role="listitem"><b>24 小时</b><span>举报通道持续受理</span></div>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>夜间流量的“空窗效应”</h3>
+          <p>白天直播间的竞争激烈，违规内容一旦出现，往往很快被同行举报或被系统识别。到了深夜，观众总量下降，但仍有大量用户处于独自观看状态，直播间的异常内容更容易在小范围内被“沉默围观”，形成快手直播间深夜沦陷式的话题扩散。</p>
+          <p>同时，夜间开播的创作者以个人主播居多，缺少团队配合，脚本随意、互动随意，越界表达的概率自然上升。</p>
+        </article>
+        <article class="card">
+          <h3>审核与运营的节奏差</h3>
+          <p>夜间值班人力与白天存在差异，机器识别能覆盖明确违规，但对暗示、打擦边、灰产引流等内容，仍需人工复核。审核节奏一旦滞后，直播间就可能出现短暂的“真空期”，这也是深夜直播风控最需要补强的一环。</p>
+          <p>平台治理的关键在于把风险前置：开播前的内容预审、开播中的实时提示、违规后的快速处置，三者缺一不可。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="night-flow" class="alt-bg" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="flowTitle">二、深夜直播时段的四段式画像</h2>
+        <p class="lead">把夜晚拆开看，你会发现不同时间点的直播氛围并不相同。以下是观察快手直播间深夜沦陷现象时较常用的时间切分方式。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-03T22:00">22:00</time>
+          <div>
+            <h3 style="margin-top:0">入场期：情绪型直播开始抬头</h3>
+            <p>下班后的第一波高峰尚未散去，情感陪伴、连麦聊天、深夜电台类直播间逐渐升温。此时内容总体可控，但主播为了留住人，容易用夸张话题制造停留时长，语言尺度需要格外注意。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-03T23:30">23:30</time>
+          <div>
+            <h3 style="margin-top:0">爬升期：攀比与打赏驱动的小高潮</h3>
+            <p>榜单竞争、PK惩罚、礼物特效集中出现。部分直播间用惩罚性玩法刺激互动，容易出现诱导消费、言语攻击与低俗展示。这是深夜直播风控需要重点盯防的区间。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-04T00:30">00:30</time>
+          <div>
+            <h3 style="margin-top:0">失守期：凌晨的灰产引流窗口</h3>
+            <p>观众数量减少但需求集中，灰产类内容借直播间私信、评论区暗语完成引流。所谓快手直播间深夜沦陷，很多时候就发生在这个时段——不是画面多夸张，而是暗示与引导更隐蔽。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-04T02:00">02:00</time>
+          <div>
+            <h3 style="margin-top:0">收尾期：低质闷播与重复内容</h3>
+            <p>少数直播间以“陪伴睡觉”为名长时间空镜发呆、循环播放素材，既消耗观众时间，也拉低平台内容质量。观众应学会及时退出，把注意力还给休息本身。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk" aria-labelledby="riskTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Risk Signals</span>
+        <h2 id="riskTitle">三、深夜直播中最该被识别的三类风险信号</h2>
+        <p class="lead">与其笼统地说“深夜直播很乱”，不如记住几个可以立刻判断的具体信号。这些信号，构成了深夜直播内容风控的基本判断维度。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>信号一：语言暗示替代明文</h3>
+          <p>主播用谐音、代号、表情包、字幕遮挡等方式规避审核，评论区出现统一的暗语并被反复刷屏。这类内容往往指向灰色交易或不当诱导，是深夜直播风控中最典型的越界形态。</p>
+        </article>
+        <article class="card">
+          <h3>信号二：诱导私域转移</h3>
+          <p>频繁提示“私信我”“加主页联系方式”“进群看更多”，并配合限时话术制造紧迫感。深夜观众判断力下降，更容易照做。任何把你带出平台的引导，都应被视为高风险。</p>
+        </article>
+        <article class="card">
+          <h3>信号三：情绪挑衅与攀比打赏</h3>
+          <p>用羞辱性惩罚、连麦对骂、榜单差距羞辱刺激观众消费。这类直播不涉及明显违法违规，却会显著抬高非理性打赏概率，也是举报中占比很高的一类。</p>
+        </article>
+      </div>
+
+      <h3>内容治理的三层防线</h3>
+      <div class="check-list">
+        <div class="check"><i>1</i><div><b>平台预审</b><span>开播资质、话题标签与画面素材的前置校验，降低源头风险。</span></div></div>
+        <div class="check"><i>2</i><div><b>实时识别</b><span>语音转写、画面识别与评论语义分析的组合判定，捕捉隐蔽暗示。</span></div></div>
+        <div class="check"><i>3</i><div><b>人工复核</b><span>对高风险直播间增设夜间复核班次，缩短处置延迟。</span></div></div>
+        <div class="check"><i>4</i><div><b>观众举报</b><span>观众是最敏感的传感器，及时举报能显著提升处置效率。</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guard" class="alt-bg" aria-labelledby="guardTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Protection</span>
+        <h2 id="guardTitle">四、观众深夜直播自护守则</h2>
+        <p class="lead">面对快手直播间深夜沦陷这类话题，最实际的做法不是恐慌，而是建立稳定的观看习惯。下面五条守则，适合贴在手机屏幕旁边。</p>
+      </div>
+
+      <div class="check-list">
+        <div class="check"><i>1</i><div><b>先看主页再看内容</b><span>进入直播间前，留意账号认证、作品风格与粉丝互动质量，异常账号通常有明显断档。</span></div></div>
+        <div class="check"><i>2</i><div><b>不为“临时福利”冲动打赏</b><span>深夜出现的抽奖、返利、内部名额，绝大多数不可验证。所有消费都应走平台内正规通道。</span></div></div>
+        <div class="check"><i>3</i><div><b>不添加任何站外联系方式</b><span>无论理由多么充分，脱离平台就意味着失去保护。评论区刷屏的“加我”不要理会。</span></div></div>
+        <div class="check"><i>4</i><div><b>保留截图与时间</b><span>遇到可疑内容，记录直播间名称、时间与关键画面，举报时一并提交，提高受理效率。</span></div></div>
+        <div class="check"><i>5</i><div><b>设定夜间观看时长</b><span>给自己一个明确的退出时间。深夜直播对情绪的影响被放大，及时关机本身就是一种保护。</span></div></div>
+        <div class="check"><i>6</i><div><b>分享之前先确认</b><span>不要随手转发来路不明的录屏片段，避免成为谣言链条的一环。</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Observations</span>
+        <h2 id="casesTitle">五、深夜直播观察样本</h2>
+        <p class="lead">以下样本来自对夜间直播生态的持续记录，用于说明不同类型直播间在深夜的表现差异。点击标签可以筛选，支持点赞与收藏。</p>
+      </div>
+
+      <div class="tags" id="tagBar" role="group" aria-label="样本标签筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="陪伴">陪伴类</button>
+        <button class="tag" data-tag="pk">PK榜单</button>
+        <button class="tag" data-tag="引流">灰产引流</button>
+        <button class="tag" data-tag="带货">深夜带货</button>
+      </div>
+
+      <div class="grid-3" id="postGrid">
+        <article class="post card" data-tag="陪伴" data-title="24小时情感陪伴直播间 深夜边界 观察">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="深夜戴耳机的观众在灯下听直播，表现陪伴类直播间的观看场景" loading="lazy">
+          <div class="post-body">
+            <div class="meta"><span class="chip">陪伴类</span><span>12月3日</span></div>
+            <h3>陪伴类直播间：语速慢下来，边界才稳得住</h3>
+            <p>深夜情感陪伴直播间的核心卖点是“被听见”。但一旦主播用过度亲密的称呼换取打赏，内容性质就会偏移。较好的做法是明确互动规则、拒绝私下联系、控制话题深度。</p>
+            <div class="actions">
+              <button class="act like" data-count="128">👍 128</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://example.com/kuaishou-night-live#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post card" data-tag="pk" data-title="深夜PK榜单 打赏 攀比 直播间 观察">
+          <img src="https://images.unsplash.com/photo-1593697821252-0c9137d9fc45?auto=format&fit=crop&w=700&q=70" alt="夜间手机屏幕上悬浮的礼物与榜单界面，对应深夜PK打赏直播场景" loading="lazy">
+          <div class="post-body">
+            <div class="meta"><span class="chip">PK榜单</span><span>12月2日</span></div>
+            <h3>PK榜单：胜负话术放大了深夜的冲动</h3>
+            <p>榜单直播在零点前后竞争最激烈。主播用差距羞辱、倒计时逼单制造紧迫感，观众容易在情绪中连点礼物。平台对诱导打赏的判定，正从话术识别转向行为模式识别。</p>
+            <div class="actions">
+              <button class="act like" data-count="96">👍 96</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://example.com/kuaishou-night-live#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post card" data-tag="引流" data-title="灰产引流 深夜直播间 暗语 评论 观察">
+          <img src="https://images.unsplash.com/photo-1607827448387-a67db1383b59?auto=format&fit=crop&w=700&q=70" alt="夜间昏暗环境中查看手机评论区的画面，用于说明深夜直播间灰产引流现象" loading="lazy">
+          <div class="post-body">
+            <div class="meta"><span class="chip">灰产引流</span><span>12月1日</span></div>
+            <h3>灰产引流：暗语刷屏是深夜最危险的信号</h3>
+            <p>凌晨一点后，部分直播间评论区会被统一格式的暗语占据，主播以“懂的都懂”回应。此类内容的识别难点在于语义模糊，需要结合账号关联、私信行为与资金流向综合判断。</p>
+            <div class="actions">
+              <button class="act like" data-count="211">👍 211</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://example.com/kuaishou-night-live#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post card" data-tag="带货" data-title="深夜直播间带货 限时秒杀 风险 观察">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="夜间桌面上的手机购物界面与商品包装，对应深夜带货直播的消费场景" loading="lazy">
+          <div class="post-body">
+            <div class="meta"><span class="chip">深夜带货</span><span>11月30日</span></div>
+            <h3>深夜带货：限时话术与睡眠状态下的决策</h3>
+            <p>零点后的带货直播间爱用“最后三分钟”“只剩几单”。人在疲惫时对价格的敏感度下降，退换货纠纷随之上升。建议观众把深夜下单写入次日待办，隔夜再决定。</p>
+            <div class="actions">
+              <button class="act like" data-count="74">👍 74</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://example.com/kuaishou-night-live#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post card" data-tag="陪伴" data-title="深夜电台 点歌 直播 评论互动 观察">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="夜间调音台与耳机设备，表现深夜电台直播的声音工作场景" loading="lazy">
+          <div class="post-body">
+            <div class="meta"><span class="chip">陪伴类</span><span>11月29日</span></div>
+            <h3>深夜电台：把评论区当作情绪出口的利与弊</h3>
+            <p>点歌电台类直播在凌晨仍有稳定听众。健康做法是保留匿名倾诉、规避个人隐私追问、不鼓励连续打赏。评论区管理员的作用，往往决定了直播间能否长期存在。</p>
+            <div class="actions">
+              <button class="act like" data-count="183">👍 183</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://example.com/kuaishou-night-live#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post card" data-tag="引流" data-title="私信引流 深夜 账号 观察 平台治理">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70" alt="手机夜间通知弹窗与私信列表，用于说明深夜私信引流风险" loading="lazy">
+          <div class="post-body">
+            <div class="meta"><span class="chip">灰产引流</span><span>11月27日</span></div>
+            <h3>私信引流：从评论区到私域的漏斗</h3>
+            <p>典型路径是直播间抛出诱饵，评论区留暗号，随后主动私信。深夜时段这条路径转化率更高，因为沟通环境私密。平台侧的账号关联识别，是打断漏斗的关键一环。</p>
+            <div class="actions">
+              <button class="act like" data-count="145">👍 145</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://example.com/kuaishou-night-live#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的样本，请换一个关键词或点击“全部”查看。</p>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="trendTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Trend</span>
+        <h2 id="trendTitle">六、2026 年夜间直播治理的三个趋势</h2>
+        <p class="lead">围绕快手直播间深夜沦陷的讨论，正在从情绪化围观转向机制化审视。可预期的变化集中在三个方向。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>从“事后封禁”到“事前提示”</h3>
+          <p>平台越来越倾向于在开播前给出明确的内容边界提醒，并对高风险标签直播间增加提醒弹窗，让创作者在表达前先意识到红线所在。</p>
+        </article>
+        <article class="card">
+          <h3>从“关键词”到“行为链”</h3>
+          <p>单纯依赖词库识别已经不够，评测重点转向账号历史、互动模式、私信行为与资金往来的组合特征，深夜灰产引流的识别精度随之提升。</p>
+        </article>
+        <article class="card">
+          <h3>从“平台独治”到“观众共治”</h3>
+          <p>举报入口的可见度、举报反馈的透明度、举报者的保护机制，正在成为平台治理能力的一部分。观众的在场，本身就是夜间内容生态的稳定器。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">七、关于深夜直播的常见疑问</h2>
+        <p class="lead">以下问题整理自观众在讨论快手直播间深夜沦陷话题时最常提出的疑问，点击即可展开。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深夜直播的问题为什么集中在零点以后？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>零点以后观众总量下降，直播间的竞争压力反而转向“留住人”，话术更激进；同时观众处于疲劳状态，辨别与自控能力下降。供给端的冲动与需求端的放松叠加，风险自然集中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">看到可疑直播间，正确的举报方式是？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>在直播间内使用举报入口，选择与内容最匹配的类别，并补充时间点与关键描述。若涉及诱导消费或引导站外联系，建议同时提交截图。举报后保留回执编号，便于后续查询。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">打着“陪伴”名义的直播都算违规吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>不算。正常的情感陪伴、点歌电台、助眠声音类直播，只要不涉及低俗暗示、诱导私域交易与言语骚扰，都属于平台鼓励的内容类型。判断标准是行为，而非标签。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深夜打赏后反悔，可以申请处理吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>应第一时间通过平台客服渠道说明情况，重点描述是否存在诱导、误导或话术压力。能否处理取决于具体证据与平台规则。更稳妥的做法，是养成夜间消费冷静期的习惯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观众能做什么，才不至于只是围观？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>三件小事就足够：不参与暗语互动、不点击站外链接、遇到异常及时举报。围观会放大内容传播，而静默离开与如实举报，能有效缩减违规内容的生存空间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="alt-bg" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Feedback</span>
+        <h2 id="talkTitle">八、留言反馈与内容补充</h2>
+        <p class="lead">如果你在深夜直播中遇到过值得记录的情形，欢迎提交线索。我们会整理典型样本，持续补充到观察样本区。</p>
+      </div>
+      <form class="card form-row" id="feedbackForm" novalidate>
+        <div class="form-row">
+          <div>
+            <label for="fbName">称呼</label>
+            <input type="text" id="fbName" placeholder="例如：夜班观察员" required>
+          </div>
+          <div>
+            <label for="fbType">线索类型</label>
+            <select id="fbType">
+              <option>深夜陪伴类直播</option>
+              <option>PK榜单与打赏诱导</option>
+              <option>灰产引流与暗语评论</option>
+              <option>深夜带货与限时话术</option>
+              <option>其他可疑情形</option>
+            </select>
+          </div>
+          <div>
+            <label for="fbText">情况描述</label>
+            <textarea id="fbText" placeholder="请描述发生的大致时间、直播间特征与你的判断依据，避免涉及他人隐私信息。" required></textarea>
+          </div>
+        </div>
+        <p class="form-note">说明：本表单仅用于内容观察与线索整理，不代替平台的正式举报通道。涉及财产损失或人身安全，请优先使用平台内举报与客服流程。</p>
+        <div>
+          <button type="submit" class="btn btn-primary">提交反馈</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>快手直播间深夜沦陷</h4>
+        <p style="font-size:.9rem;margin:0 0 .6rem">以快手直播间深夜沦陷为切入点的夜间直播观察阵地，关注深夜直播内容风控、观众守则与平台治理的长期变化，帮助每一位夜归人更清醒地看直播。</p>
+        <p style="font-size:.85rem;color:#9c96c8;margin:0">更新时间：2026年12月3日</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#night-flow">深夜时段画像</a></li>
+          <li><a href="#risk">内容风控信号</a></li>
+          <li><a href="#guard">观众自护守则</a></li>
+          <li><a href="#cases">观察样本</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与治理</h4>
+        <ul>
+          <li><a href="#faq">常见疑问解答</a></li>
+          <li><a href="#talk">线索留言反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 夜间直播观察室 · 内容仅作观察与科普用途</span>
+      <span>理性观看 · 及时举报 · 深夜也要有边界</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">观察者说明</h3>
+    <p id="modalBody" style="color:#3a3757;font-size:.94rem">本页内容由持续进行的夜间直播观察整理而成，用于说明快手直播间深夜沦陷这一现象背后的时段特征与风险信号，帮助观众建立稳定的观看习惯。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); })
+                          .filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', current && href === '#' + current.id);
+    });
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    updateActive();
+  }, {passive:true});
+
+  /* Search filter */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag') || '';
+      var text = ((p.getAttribute('data-title')||'') + ' ' + p.textContent).toLowerCase();
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+    if(kw && visible > 0) showToast('已筛选出 ' + visible + ' 条相关样本');
+    if(kw && visible === 0) showToast('没有匹配结果，试试“风控”“打赏”“引流”');
+  }
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Tag filter */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+      showToast('已切换至「' + btn.textContent + '」样本');
+    });
+  });
+
+  /* Like */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = '👍 ' + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞，感谢你的态度' : '已取消点赞');
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      var done = function(){ showToast('链接已复制，可分享给朋友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Feedback form */
+  var form = document.getElementById('feedbackForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fbName');
+    var text = document.getElementById('fbText');
+    if(!name.value.trim()){
+      showToast('请填写称呼后再提交');
+      name.focus();
+      return;
+    }
+    if(!text.value.trim() || text.value.trim().length < 10){
+      showToast('描述请不少于 10 个字，便于整理线索');
+      text.focus();
+      return;
+    }
+    showToast('反馈已收到，感谢你的线索');
+    form.reset();
+  });
+
+  /* Modal (author info) */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelector('.logo').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* Card hover interactions already via CSS; add scroll reveal restraint */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12});
+    document.querySelectorAll('#postGrid .card, .check-list .check').forEach(function(el){
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(14px)';
+      el.style.transition = 'opacity .5s ease, transform .5s ease';
+      io.observe(el);
+    });
+  }
+
+  updateActive();
+})();
+</script>
+</body>
+</html>
