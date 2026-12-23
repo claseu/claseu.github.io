@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑暗爆料视频_深度调查影像发布_真相溯源与线索平台</title>
+<meta name="description" content="黑暗爆料视频以深度调查影像记录暗处真相，提供线索征集、影像溯源、事件时间线与公众核查，让每段黑暗爆料视频都可被追踪验证。">
+<meta name="keywords" content="黑暗爆料视频,深度调查影像,线索征集,暗访记录,影像溯源,事件时间线,公众核查">
+<link rel="canonical" href="https://www.example.com/">
+<meta name="theme-color" content="#12323f">
+<meta property="og:title" content="黑暗爆料视频_深度调查影像发布_真相溯源与线索平台">
+<meta property="og:description" content="黑暗爆料视频以深度调查影像记录暗处真相，提供线索征集、影像溯源、事件时间线与公众核查。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#0d2530;
+  --ink-2:#1d4658;
+  --brand:#146b7a;
+  --brand-2:#0f8f96;
+  --accent:#c8501e;
+  --accent-2:#e8a13a;
+  --paper:#eef4f5;
+  --paper-2:#ffffff;
+  --line:#cfdfe2;
+  --muted:#4d646d;
+  --shadow:0 10px 30px rgba(13,37,48,.10);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,1.1rem + 1.4vw,2.1rem);letter-spacing:.02em}
+h3{font-size:clamp(1.1rem,.95rem + .6vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem;outline:3px solid #fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(238,244,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.1rem,1rem + .5vw,1.4rem);
+  font-weight:800;letter-spacing:.06em;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;flex:0 0 auto;
+}
+.logo::before{
+  content:"";width:.75em;height:.75em;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent-2),var(--accent) 70%);
+  box-shadow:0 0 0 4px rgba(200,80,30,.16);
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--paper-2);border:1px solid var(--line);color:var(--ink);
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+  min-height:44px;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav{display:flex;gap:.2rem;flex:1 1 auto;justify-content:flex-end;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--paper-2);text-decoration:none;color:var(--brand)}
+.nav a:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf3f4;overflow:hidden;
+  background:linear-gradient(140deg,#0b2029 0%,#12323f 45%,#1a4d5c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(60% 80% at 85% 10%,rgba(15,143,150,.38),transparent 65%),
+    radial-gradient(50% 60% at 10% 95%,rgba(200,80,30,.30),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#8fd3d6;border:1px solid rgba(143,211,214,.35);padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);letter-spacing:.03em;margin-bottom:.5em;color:#fff}
+.hero h1 span{color:var(--accent-2)}
+.hero-lead{font-size:clamp(1rem,.95rem + .35vw,1.15rem);color:#c9dfe2;max-width:46ch;margin-bottom:1.5rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;min-height:46px;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(200,80,30,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(200,80,30,.48);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf3f4;border-color:rgba(234,243,244,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.14)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.3rem;border-top:1px solid rgba(234,243,244,.18)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;letter-spacing:.02em}
+.hero-stats div span{font-size:.82rem;color:#9fc3c8}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .kicker{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:800;text-transform:uppercase;margin-bottom:.5rem;display:block}
+.sec-head p{color:var(--muted)}
+.sec-alt{background:var(--paper-2)}
+
+/* grid cards */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(13,37,48,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin-bottom:.45em;color:var(--ink)}
+.card p{color:var(--muted);margin-bottom:0;font-size:.96rem}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(15,143,150,.16),rgba(200,80,30,.14));
+  color:var(--brand);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.stat-num{font-size:1.7rem;font-weight:800;color:var(--brand);letter-spacing:.02em;display:block}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--paper-2);color:var(--ink-2);
+  padding:.45rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;min-height:40px;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .9rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.92rem;color:var(--ink);
+  padding:.35rem .2rem;min-width:11rem;
+}
+.search-box input:focus{outline:none}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(15,143,150,.16)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.42rem .9rem;font-weight:700;font-size:.85rem;cursor:pointer;min-height:38px;
+}
+.search-box button:hover{background:var(--brand-2)}
+.filter-note{color:var(--muted);font-size:.86rem;margin:-.4rem 0 1.2rem}
+
+/* case cards */
+.case{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.case-img{position:relative;overflow:hidden;background:#0f2a34}
+.case-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.case:hover .case-img img{transform:scale(1.05)}
+.case-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(13,37,48,.82);color:#eaf3f4;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.case-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.case-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.case-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.case-body p{font-size:.92rem;color:var(--muted);margin:0}
+.case-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:transparent;color:var(--ink-2);border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;font-weight:600;cursor:pointer;transition:all .18s;min-height:36px;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:rgba(15,143,150,.07)}
+.act:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.act.liked{background:rgba(200,80,30,.12);border-color:var(--accent);color:var(--accent)}
+.act.saved{background:rgba(15,143,150,.12);border-color:var(--brand);color:var(--brand)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding-left:2.4rem;margin-bottom:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.45rem;width:16px;height:16px;border-radius:50%;
+  background:var(--paper-2);border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(15,143,150,.12);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.06em;margin-bottom:.2rem}
+.timeline h3{font-size:1.05rem;margin:0 0 .25em}
+.timeline p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);width:100%;aspect-ratio:5/4;object-fit:cover}
+.split ul{padding-left:1.1rem;color:var(--muted);margin:1rem 0 0}
+.split ul li{margin-bottom:.5rem}
+.quote{margin:1.4rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);background:rgba(200,80,30,.07);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.95rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font:inherit;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  cursor:pointer;align-items:center;min-height:48px;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px}
+.faq-q .plus{flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--paper);display:grid;place-items:center;color:var(--brand);font-weight:800;transition:transform .25s,background .25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a-inner{padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.95rem}
+
+/* subscribe / form */
+.subscribe{background:linear-gradient(135deg,#12323f,#1a4d5c);color:#eaf3f4;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);box-shadow:var(--shadow)}
+.subscribe h2{color:#fff}
+.subscribe p{color:#bcd6da}
+.form-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.form-row input, .form-row select{
+  flex:1 1 14rem;border:1px solid rgba(234,243,244,.3);background:rgba(255,255,255,.09);
+  color:#fff;border-radius:10px;padding:.75rem .9rem;font:inherit;font-size:.95rem;min-height:46px;
+}
+.form-row input::placeholder{color:#a9c6ca}
+.form-row input:focus,.form-row select:focus{outline:3px solid var(--accent-2);outline-offset:2px}
+.form-row select option{color:var(--ink)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:120;
+  width:48px;height:48px;border-radius:50%;border:1px solid var(--line);
+  background:var(--paper-2);color:var(--brand);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.to-top:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px}
+
+/* footer */
+.site-footer{background:#0b2029;color:#9fc3c8;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#eaf3f4;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#9fc3c8;font-size:.92rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#89aeb3}
+.footer-bottom{border-top:1px solid rgba(159,195,200,.2);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7c9da3}
+
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;flex-direction:column;width:100%;align-items:stretch;
+    background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+    padding:.5rem;margin-top:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+}
+@media (max-width:640px){
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;flex:1}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">黑暗爆料视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">平台定位</a>
+      <a href="#cases">影像档案</a>
+      <a href="#timeline">时间线</a>
+      <a href="#verify">溯源核查</a>
+      <a href="#insight">一线观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#submit">投稿入口</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">深度调查影像 · 公开溯源</span>
+      <h1 id="heroTitle">黑暗爆料视频：把暗处的事，放进<span>可验证的光</span>里</h1>
+      <p class="hero-lead">我们收集、整理并公开那些拍摄于深夜、后厨、工地与隐秘角落的影像记录。每一段黑暗爆料视频都会标注采集时间、地点线索、原始素材哈希与核查进度，让关心真相的人能够沿着证据走一遍。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#cases">查看影像档案</a>
+        <a class="btn btn-ghost" href="#submit">提交一条线索</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong id="statVideos">1286</strong><span>已归档影像条目</span></div>
+        <div><strong>93.4%</strong><span>完成初步源数据比对</span></div>
+        <div><strong>217</strong><span>条线索进入深度核查</span></div>
+      </div>
+    </div>
+    <figure class="hero-media">
+      <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70" alt="夜间街区中手持设备记录黑暗爆料视频的调查员" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="about" class="sec-alt" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">平台定位</span>
+      <h2 id="aboutTitle">黑暗爆料视频不是猎奇合集，而是一条证据链</h2>
+      <p>一段影像从进入平台到公开发布，要经过登记、去重、时间校验、场景比对与人工复核五道工序。我们相信，真正有价值的黑暗爆料视频，必须能被追问、被复看、被交叉印证，而不是只留下几秒钟的情绪。</p>
+    </div>
+    <div class="grid g-4">
+      <article class="card">
+        <div class="icon" aria-hidden="true">01</div>
+        <h3>原始素材留存</h3>
+        <p>上传即刻生成内容指纹，原始文件在加密存储中保留，任何剪辑版本都标记为派生稿，避免二次剪辑改写现场。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">02</div>
+        <h3>时空信息校验</h3>
+        <p>结合拍摄设备的元数据、环境光影、季节性植被与周边标识，对黑暗爆料视频的发生时间与区域做交叉比对。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">03</div>
+        <h3>多方信源回访</h3>
+        <p>联络影像中出现场所的周边经营者、在场人员与属地管理方，对关键画面进行口头与书面双向核实。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">04</div>
+        <h3>公开进度看板</h3>
+        <p>每条影像都附有核查阶段、疑点清单与后续更新日期，读者能看到结论是怎么一步步形成的，而非一次性下定论。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="cases" aria-labelledby="casesTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">影像档案</span>
+      <h2 id="casesTitle">近期公开的黑暗爆料视频档案</h2>
+      <p>下列条目按核查主题分类。你可以用标签筛选，也可以输入地点、行业或时间关键词检索；所有条目均附核查说明与影像来源类型。</p>
+    </div>
+
+    <div class="toolbar" role="group" aria-label="按主题筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部档案</button>
+      <button class="chip" data-filter="food" aria-pressed="false">餐饮后厨</button>
+      <button class="chip" data-filter="site" aria-pressed="false">施工现场</button>
+      <button class="chip" data-filter="night" aria-pressed="false">夜间街区</button>
+      <button class="chip" data-filter="waste" aria-pressed="false">废弃物处置</button>
+      <label class="search-box">
+        <span class="sr-only" style="position:absolute;left:-9999px">搜索档案</span>
+        <input type="search" id="caseSearch" placeholder="搜索地点 / 行业 / 时间" aria-label="搜索影像档案">
+        <button type="button" id="caseSearchBtn">检索</button>
+      </label>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 条档案。</p>
+
+    <div class="grid g-3" id="caseGrid">
+
+      <article class="case" data-cat="food" data-keywords="深夜 后厨 冷链 仓库 城西 2026">
+        <div class="case-img">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="凌晨时段餐饮后厨操作台与冷链箱的视频画面" loading="lazy" width="700" height="437">
+          <span class="case-tag">餐饮后厨</span>
+        </div>
+        <div class="case-body">
+          <h3>城西冷链仓后厨夜间作业记录</h3>
+          <div class="case-meta"><span>2026-11-18</span><span>时长 04:12</span><span>核查中</span></div>
+          <p>一段连续拍摄的黑暗爆料视频显示，夜间补货时段存在未按温区存放的操作。影像已与冷库出入库单据比对。</p>
+          <div class="case-actions">
+            <button class="act like" type="button" data-count="214">👍 <span>214</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="site" data-keywords="工地 夜间 施工 扬尘 城南 塔吊">
+        <div class="case-img">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=70" alt="夜间工地塔吊作业与照明灯带的黑暗爆料视频截图" loading="lazy" width="700" height="437">
+          <span class="case-tag">施工现场</span>
+        </div>
+        <div class="case-body">
+          <h3>城南工地夜间照明与降尘实况</h3>
+          <div class="case-meta"><span>2026-11-09</span><span>时长 06:48</span><span>已核实</span></div>
+          <p>黑暗爆料视频记录了连续三夜的施工作业节奏，包含降尘设备启停时间点，已与工地在线监测数据形成时间对照。</p>
+          <div class="case-actions">
+            <button class="act like" type="button" data-count="176">👍 <span>176</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="night" data-keywords="夜市 摊位 占道 光污染 老城 街区">
+        <div class="case-img">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="老城夜市街区夜间摊位的黑暗爆料视频画面" loading="lazy" width="700" height="437">
+          <span class="case-tag">夜间街区</span>
+        </div>
+        <div class="case-body">
+          <h3>老城夜市收摊后的通道占用情况</h3>
+          <div class="case-meta"><span>2026-10-27</span><span>时长 03:05</span><span>核查中</span></div>
+          <p>影像在午夜后拍摄，呈现摊位设备与推车残留于消防通道的状态。周边商户给出了两种不同说法，仍在补充记录。</p>
+          <div class="case-actions">
+            <button class="act like" type="button" data-count="329">👍 <span>329</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="waste" data-keywords="废弃物 转运 堆场 粉尘 城北 清运">
+        <div class="case-img">
+          <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=700&q=70" alt="城北废弃物堆场夜间转运车辆的黑暗爆料视频影像" loading="lazy" width="700" height="437">
+          <span class="case-tag">废弃物处置</span>
+        </div>
+        <div class="case-body">
+          <h3>城北堆场夜间转运路线追踪</h3>
+          <div class="case-meta"><span>2026-10-15</span><span>时长 07:30</span><span>已核实</span></div>
+          <p>通过对一段长镜头黑暗爆料视频的车牌与路线比对，还原了三个夜间时段的转运轨迹，相关路段去向已列入公开说明。</p>
+          <div class="case-actions">
+            <button class="act like" type="button" data-count="402">👍 <span>402</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="food" data-keywords="外卖 制餐 明档 隔间 商圈 深夜">
+        <div class="case-img">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="商圈外卖档口深夜制餐隔间的黑暗爆料视频画面" loading="lazy" width="700" height="437">
+          <span class="case-tag">餐饮后厨</span>
+        </div>
+        <div class="case-body">
+          <h3>商圈外卖档口深夜制餐隔间观察</h3>
+          <div class="case-meta"><span>2026-09-28</span><span>时长 05:17</span><span>核查中</span></div>
+          <p>黑暗爆料视频拍摄到隔间内操作台与地面清洁衔接的时间差，画面已逐帧标注，等待场所方回应后更新核查结论。</p>
+          <div class="case-actions">
+            <button class="act like" type="button" data-count="158">👍 <span>158</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="night" data-keywords="隧道 照明 巡检 夜间 道路 施工灯">
+        <div class="case-img">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="夜间隧道照明巡检与黑暗爆料视频记录现场" loading="lazy" width="700" height="437">
+          <span class="case-tag">夜间街区</span>
+        </div>
+        <div class="case-body">
+          <h3>城市隧道夜间照明故障巡检记录</h3>
+          <div class="case-meta"><span>2026-09-11</span><span>时长 04:40</span><span>已核实</span></div>
+          <p>影像显示隧道一段照明连续熄灭后的车流通行状态，曝光参数与灯具维修记录互相印证，形成完整时间链。</p>
+          <div class="case-actions">
+            <button class="act like" type="button" data-count="271">👍 <span>271</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="timeline" class="sec-alt" aria-labelledby="timelineTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">事件时间线</span>
+      <h2 id="timelineTitle">一条黑暗爆料视频的完整生命周期</h2>
+      <p>从线索进入平台到结论对外更新，我们保留每一个节点的记录。时间线不仅服务读者，也方便当事人对核查过程提出异议与补充材料。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time>D+0 · 线索登记</time>
+        <h3>提交与去重</h3>
+        <p>线索提交后系统自动生成内容指纹，与历史库比对重复度。黑暗中拍摄、画面抖动或像素较低的黑暗爆料视频同样会被受理，只需说明获取方式。</p>
+      </li>
+      <li>
+        <time>D+1 至 D+3 · 初筛</time>
+        <h3>基础信息校核</h3>
+        <p>编辑团队确认拍摄设备、时长、可辨识标识与环境线索，判断是否具备继续核查的价值，并标注初步疑点。</p>
+      </li>
+      <li>
+        <time>D+4 至 D+10 · 深查</time>
+        <h3>交叉印证</h3>
+        <p>联络多方信源，调取公开可得的运行数据与出入记录，对黑暗爆料视频中的关键画面做逐帧时间标注。</p>
+      </li>
+      <li>
+        <time>D+11 至 D+15 · 复核</time>
+        <h3>异议与修订</h3>
+        <p>把核查摘要递交相关方，保留其回应记录。若出现反证，我们在页面公开修订说明，不做静默删除。</p>
+      </li>
+      <li>
+        <time>D+16 起 · 发布</time>
+        <h3>公开与持续更新</h3>
+        <p>影像档案上线，标注核查状态；重要新证据出现时更新版本号与日期，读者可据此判断信息的时效性。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="verify" aria-labelledby="verifyTitle">
+  <div class="wrap split">
+    <figure>
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="编辑团队在电脑前逐帧校验黑暗爆料视频的画面" loading="lazy" width="800" height="640">
+    </figure>
+    <div>
+      <span class="kicker">溯源核查</span>
+      <h2 id="verifyTitle">判断一段黑暗爆料视频可信度的五个维度</h2>
+      <p>低照度画面最容易被误读，也最容易被利用。我们总结出一套相对稳定的判断方式，供普通读者在转发之前自己先看一遍。</p>
+      <ul>
+        <li><strong>光影一致性：</strong>检查画面中多光源交汇处的阴影方向，判断是否来自同一时间与同一现场。</li>
+        <li><strong>时间锚点：</strong>寻找电子屏、时钟、报站或灯箱等带时间信息的物体，与视频元数据互相校验。</li>
+        <li><strong>连续性：</strong>关注镜头之间的手部位置、衣物褶皱与环境小物件，确认是否存在剪接点。</li>
+        <li><strong>声音指纹：</strong>环境底噪与远处提示音往往比画面更难伪造，是判断黑暗爆料视频真实性的重要参考。</li>
+        <li><strong>证词吻合：</strong>不同来源、互不认识的目击者对同一时段的描述是否在关键细节上重合。</li>
+      </ul>
+      <blockquote class="quote">提示：拿到一段黑暗爆料视频时，先别急着转发。把播放速度降到 0.25 倍，看画面边缘是否出现反光不一致，往往比看中间的主体更有用。</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="insight" class="sec-alt" aria-labelledby="insightTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">一线观察</span>
+      <h2 id="insightTitle">从近期公开讨论中看到的三个变化</h2>
+      <p>随着手机夜拍能力提升，普通人记录现场的门槛正在降低。这既让黑暗爆料视频的数量增长，也带来了新的辨别难题。</p>
+    </div>
+    <div class="grid g-3">
+      <article class="card">
+        <span class="stat-num" aria-hidden="true">×3.2</span>
+        <h3>夜间素材增长</h3>
+        <p>近一年平台收到的低照度素材数量约为上一年的三倍。大量影像来自普通市民通勤路上的随手记录，画面虽粗糙，但时间与地点信息往往更完整。</p>
+      </article>
+      <article class="card">
+        <span class="stat-num" aria-hidden="true">68%</span>
+        <h3>关键疑点集中在声音</h3>
+        <p>在需要进一步核查的黑暗爆料视频中，超过半数争议来自音频与画面的匹配度。环境底噪的突变是发现拼接痕迹最直接的线索。</p>
+      </article>
+      <article class="card">
+        <span class="stat-num" aria-hidden="true">11 天</span>
+        <h3>平均核查周期</h3>
+        <p>从线索登记到首次公开核查摘要，平均需要 11 天。周期长短取决于可调取的公开数据是否充足，以及相关方回应的速度。</p>
+      </article>
+    </div>
+    <p style="margin-top:1.6rem;color:var(--muted)">对于希望参与核查的读者，我们建议从身边开始：记录自家楼下的夜间照明、垃圾清运时间与施工噪音，长期积累的连续记录，比任何单段黑暗爆料视频都更有说明力。平台已开放「长期观察」条目类型，鼓励按周或按月提交同一地点的对比影像。</p>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">常见问题</span>
+      <h2 id="faqTitle">关于黑暗爆料视频的投稿、审核与使用</h2>
+      <p>以下问题来自近半年的读者来信，整理后公开，便于新提交者少走弯路。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>拍摄时画面很暗，平台还会受理吗</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">会。低照度并不是拒收理由。只要原始文件未被反复压缩，并且你能说明获取方式与大致时间，编辑团队会尝试通过亮度提升与降噪恢复细节。需要注意的是，请不要在上传前自行添加字幕或背景音乐，这类改动会削弱影像的证明力。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>提交线索后，我的身份会被公开吗</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">默认不公开。平台在核查过程中可能需要对提交者回访补充细节，但不会在页面公开姓名、联系方式或设备信息。若你希望完全匿名，可在提交时选择匿名通道，此时我们会仅保留必要的影像指纹用于后续比对。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>为什么有些黑暗爆料视频标注为「核查中」</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">「核查中」表示影像的基本信息已经登记，但关键疑点尚未获得足够交叉印证。我们选择公开状态而非等待全部结论，是为了让关心此事的人同步看到进展，也欢迎知情者补充材料。状态会随时间更新，页面底部的更新日期即为最新版本标记。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>可以转载或引用已公开的影像档案吗</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">可以，但请保留来源标注与核查状态说明，不要截去疑点清单与更新日期，以免读者误把「核查中」的条目当作「已核实」。如果用于二次创作，请勿对原始画面做加速、变速或替换音频处理。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>如果我不是当事人，只是路过拍到，能提交吗</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">可以，而且这类影像很有价值。路过的记录者通常没有立场预设，反而更容易保留完整时序信息。提交时请尽量附上拍摄前后数分钟的原始片段，哪怕画面中没有直接对照物，也有助于编辑团队判断现场氛围与时间走向。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="submit" class="sec-alt" aria-labelledby="submitTitle">
+  <div class="wrap">
+    <div class="subscribe">
+      <span class="kicker" style="color:var(--accent-2)">投稿入口</span>
+      <h2 id="submitTitle">把你在暗处看到的那一刻，交给可核查的流程</h2>
+      <p>填写基础信息即可开始登记。编辑团队会在 48 小时内完成初筛，并通过你留下的联系方式告知受理结果。影像原文件请勿提前剪辑，也不要删除拍摄时的原始时间与位置信息。</p>
+      <form class="form-row" id="submitForm" novalidate>
+        <input type="text" id="submitterName" placeholder="称呼（可匿名）" aria-label="称呼">
+        <input type="text" id="submitterPlace" placeholder="拍摄地点（城市 / 区域）" aria-label="拍摄地点">
+        <select id="submitterCat" aria-label="线索类别">
+          <option value="餐饮后厨">餐饮后厨</option>
+          <option value="施工现场">施工现场</option>
+          <option value="夜间街区">夜间街区</option>
+          <option value="废弃物处置">废弃物处置</option>
+          <option value="长期观察">长期观察</option>
+        </select>
+        <button class="btn btn-primary" type="submit">提交线索</button>
+      </form>
+      <p style="margin-top:1rem;font-size:.86rem;color:#9fc3c8">提交即表示你同意平台按匿名规则处理信息。请勿提交涉及个人隐私且无公共价值的内容。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑暗爆料视频</h3>
+        <p>一个专注于深度调查影像公开溯源的中文平台。我们相信低照度画面同样值得被认真对待，每一条黑暗爆料视频都应当有可追问的证据链。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <a href="#about">平台定位</a>
+        <a href="#cases">影像档案</a>
+        <a href="#timeline">事件时间线</a>
+        <a href="#verify">溯源核查</a>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <a href="#submit">提交线索</a>
+        <a href="#faq">常见问题</a>
+        <a href="#insight">一线观察</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+      <div>
+        <h3>核查原则</h3>
+        <a href="#verify">五维可信度判断</a>
+        <a href="#timeline">异议与修订</a>
+        <a href="#cases">状态标注说明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑暗爆料视频 · 深度调查影像公开溯源平台</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  navToggle.addEventListener("click", function(){
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "关闭" : "菜单";
+  });
+  siteNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 860){
+      siteNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 档案筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cases = Array.prototype.slice.call(document.querySelectorAll("#caseGrid .case"));
+  var searchInput = document.getElementById("caseSearch");
+  var searchBtn = document.getElementById("caseSearchBtn");
+  var filterNote = document.getElementById("filterNote");
+  var currentFilter = "all";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var catOk = currentFilter === "all" || c.getAttribute("data-cat") === currentFilter;
+      var text = (c.textContent + " " + c.getAttribute("data-keywords")).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      c.style.display = visible ? "" : "none";
+      if(visible) shown++;
+    });
+    filterNote.textContent = "当前显示 " + shown + " 条档案" + (q ? "（关键词：" + q + "）" : "") + "。";
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      currentFilter = chip.getAttribute("data-filter");
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener("click", function(){
+    applyFilter();
+    if(!searchInput.value.trim()) showToast("请输入地点、行业或时间关键词");
+  });
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll(".act.like").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var span = btn.querySelector("span");
+      var base = parseInt(btn.getAttribute("data-count"), 10);
+      var liked = btn.classList.toggle("liked");
+      span.textContent = liked ? (base + 1) : base;
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      showToast(liked ? "已为这条黑暗爆料视频档案点赞" : "已取消点赞");
+    });
+  });
+  document.querySelectorAll(".act.save").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var saved = btn.classList.toggle("saved");
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      btn.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+      showToast(saved ? "已加入你的收藏列表" : "已从收藏列表移除");
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    var a = item.querySelector(".faq-a");
+    q.addEventListener("click", function(){
+      var willOpen = !item.classList.contains("open");
+      item.classList.toggle("open", willOpen);
+      q.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      a.style.maxHeight = willOpen ? (a.scrollHeight + 24) + "px" : "0px";
+    });
+  });
+
+  /* 投稿表单 */
+  var form = document.getElementById("submitForm");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var place = document.getElementById("submitterPlace").value.trim();
+    if(!place){
+      showToast("请先填写拍摄地点或区域");
+      document.getElementById("submitterPlace").focus();
+      return;
+    }
+    var cat = document.getElementById("submitterCat").value;
+    showToast("线索已登记：" + place + " · " + cat + "，等待 48 小时内初筛");
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  function onScroll(){
+    if(window.scrollY > 600){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav a"));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); }).filter(Boolean);
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute("aria-current", a.getAttribute("href") === "#" + en.target.id ? "true" : "false");
+          });
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px"});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 数字轻微递增动效 */
+  var statEl = document.getElementById("statVideos");
+  if(statEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var target = 1286, cur = 1000;
+    var t = setInterval(function(){
+      cur += 14;
+      if(cur >= target){ cur = target; clearInterval(t); }
+      statEl.textContent = cur;
+    }, 30);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.example.com/#website",
+      "url": "https://www.example.com/",
+      "name": "黑暗爆料视频",
+      "description": "黑暗爆料视频以深度调查影像记录暗处真相，提供线索征集、影像溯源、事件时间线与公众核查。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.example.com/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.example.com/#org",
+      "name": "黑暗爆料视频",
+      "url": "https://www.example.com/",
+      "description": "专注于深度调查影像公开溯源的中文平台。",
+      "sameAs": [
+        "https://www.example.com/about",
+        "https://www.example.com/verify"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "拍摄时画面很暗，平台还会受理吗",
+          "acceptedAnswer": { "@type": "Answer", "text": "会。低照度并不是拒收理由，只要原始文件未被反复压缩并说明获取方式与大致时间，编辑团队会尝试恢复细节。" }
+        },
+        {
+          "@type": "Question",
+          "name": "提交线索后，我的身份会被公开吗",
+          "acceptedAnswer": { "@type": "Answer", "text": "默认不公开。平台不会在页面公开姓名、联系方式或设备信息，并支持匿名通道。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么有些黑暗爆料视频标注为核查中",
+          "acceptedAnswer": { "@type": "Answer", "text": "核查中表示基本信息已登记但关键疑点尚未获得足够交叉印证，状态会随时间更新。" }
+        },
+        {
+          "@type": "Question",
+          "name": "可以转载或引用已公开的影像档案吗",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以，但需保留来源标注与核查状态说明，不要截去疑点清单与更新日期。" }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "近期公开的黑暗爆料视频档案",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "城西冷链仓后厨夜间作业记录" },
+        { "@type": "ListItem", "position": 2, "name": "城南工地夜间照明与降尘实况" },
+        { "@type": "ListItem", "position": 3, "name": "老城夜市收摊后的通道占用情况" },
+        { "@type": "ListItem", "position": 4, "name": "城北堆场夜间转运路线追踪" },
+        { "@type": "ListItem", "position": 5, "name": "商圈外卖档口深夜制餐隔间观察" },
+        { "@type": "ListItem", "position": 6, "name": "城市隧道夜间照明故障巡检记录" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
